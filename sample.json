@@ -1,0 +1,22 @@
+[
+  {
+    "id": "A",
+    "bird": "Crane",
+    "observer": "Nila"
+  },
+  {
+    "id": "B",
+    "bird": "Crane",
+    "observer": "Kai"
+  },
+  {
+    "id": "C",
+    "bird": "Owl",
+    "observer": "Nila"
+  },
+  {
+    "id": "D",
+    "bird": "Owl",
+    "observer": "Nila"
+  }
+]
