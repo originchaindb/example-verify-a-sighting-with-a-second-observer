@@ -1,6 +1,6 @@
 # Verify a sighting with a second observer
 
-**Wildlife observation** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3209) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#verify-a-sighting-with-a-second-observer)
+**Wildlife observation** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3209)
 
 **Are two reports two independent observers?** A bird club wants a second observer for unusual sightings. Two entries on a form might come from the same pair of binoculars.
 
